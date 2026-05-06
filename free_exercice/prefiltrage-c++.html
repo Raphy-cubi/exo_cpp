@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Free Mobile - Test technique C++</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.6;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    .warning {
+      text-align: center;
+      font-weight: bold;
+      color: red;
+      margin: 20px 0;
+    }
+    pre {
+      background: #f4f4f4;
+      padding: 10px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+    code {
+      font-family: Consolas, monospace;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Free Mobile – Test technique C++</h1>
+
+  <div class="warning">
+    ⚠️ Merci de ne pas divulguer le contenu de ce test ⚠️
+  </div>
+
+  <p>
+    Ce test est un <strong>premier test technique</strong>, volontairement simple, destiné à évaluer vos capacités de raisonnement, de résolution de problème, d'attention aux détails, et connaissances des structures de données communes.
+  </p>
+  <p>
+    <strong>Important :</strong> vous ne devez pas avoir recours à une IA (ChatGPT, Claude, etc.).
+    Ce test doit être réalisé seul; si vous ne pouvez pas le compléter par vous-même dans le temps imparti, il est très improbable que vous réussissiez le second test de code, plus complexe.
+  </p>
+  <p>
+    Ce test doit vous prendre environ <strong>30 minutes</strong>, merci d'indiquer dans votre réponse combien de temps vous y avez passé.
+  </p>
+
+  <hr>
+
+  <h2>Énoncé</h2>
+
+  <p>
+    Pour ce test, vous allez devoir implémenter les deux fonctions suivantes, <em>Buy</em> et <em>Sell</em>, pour une mini-plateforme en ligne permettant à des particuliers de vendre des objets d'occasion dont ils ne veulent plus.
+  </p>
+
+  <ul>
+    <li><code>Sell(userLogin, itemTitle, minPrice)</code> permet à un vendeur d’ajouter un article en vente, en indiquant le prix minimum qu'il en demande. Le rôle de cette fonction est uniquement de mémoriser les articles en vente.</li>
+    <li><code>Buy(userLogin, itemTitle, maxPrice)</code> permet à un acheteur d’acheter un article si :
+      <ol>
+        <li>Un article avec ce titre existe,</li>
+        <li>Le prix proposé par l'acheteur, maxPrice, est supérieur ou égal au prix demandé par le vendeur.</li>
+      </ol>
+      Si ces deux conditions ne sont pas réunies, l’ordre d’achat échoue.
+    </li>
+  </ul>
+
+  <h3>Contraintes</h3>
+  <ul>
+    <li>Les titres doivent correspondre <strong>exactement</strong> (sensible à la casse).</li>
+    <li>Un acheteur ne peut pas acheter ses propres articles.</li>
+  </ul>
+
+  <h3>Points importants</h3>
+  Lors de l’évaluation, nous attacherons une importance particulière aux points suivants:
+  <ol>
+    <li>La performance de l'algorithme.</li>
+    <li>L'absence de bugs et la gestion des cas limites.</li>
+  </ol>
+
+  Dans le souci de vous faire gagner du temps, nous n'attacherons pas d'importance à l'élégance du code ou son architecture, au choix des noms de variables, et aux commentaires.
+  <hr>
+
+</body>
+</html>
